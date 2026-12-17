@@ -1,4 +1,7 @@
-# ✨ 字字动画 ✨
+# ✨ 字字动画 TypeTale ✨
+
+**简体中文** · [繁體中文](./docs/zh-Hant/README.md) · [English](./docs/en-US/README.md) · [日本語](./docs/ja-JP/README.md) · [한국어](./docs/ko-KR/README.md) · [Español](./docs/es-ES/README.md)<br>
+[Português](./docs/pt-BR/README.md) · [Tiếng Việt](./docs/vi-VN/README.md) · [Français](./docs/fr-FR/README.md) · [Deutsch](./docs/de-DE/README.md) · [Bahasa Indonesia](./docs/id-ID/README.md) · [Русский](./docs/ru-RU/README.md)
 
 [字字动画（TypeTale）](https://typetale.top/) 是一款完全免费的 AI 视频创作软件，支持 AI 漫剧、AI 短剧、AI 电影和小说推文制作。
 
@@ -6,12 +9,25 @@
 
 🎉 字字动画目前**完全免费**，并承诺现有功能与以后的基础功能**永久免费**。
 
+## ⚡ [字字动画算力平台](https://zizidonghua.com/)
+
+字字动画算力平台提供**语言、图片、视频**三大类低价模型。比如制作一集 AI 漫剧，可以先把小说改写成分镜脚本，再生成角色和场景图，最后让分镜画面动起来。
+
+| 类别 | 模型示例 | 适合做什么 |
+| --- | --- | --- |
+| 语言模型 | DeepSeek V4 Flash · Qwen3.8 Omni Flash | 改写剧本、拆分分镜、编写提示词 |
+| 图片模型 | Qwen Image 2.0 Pro · MiniMax H3 | 设计角色、搭建场景、绘制分镜 |
+| 视频模型 | Seedance 2.5 · HappyWan · Wan 2.7 | 文生视频、图生视频、指定首尾帧生成视频 |
+
+[查看模型与实时价格](https://zizidonghua.com/pricing) · 云端模型可按需选用，按用量计费，具体费用取决于模型和生成参数。
+
 💡 有功能建议或遇到问题，欢迎[提交 Issue](https://github.com/TypeTale/TypeTale/issues) 或到 [QQ 频道](https://pd.qq.com/g/pd97018963) 交流。我们会认真阅读大家的反馈，优先处理受欢迎的建议。🙂
 
 ## 🚀 快速上手
 
 - [下载字字动画客户端](https://typetale.top/) · Windows 版和 Mac 版（Mac 仅支持 Apple M 系列芯片）
 - [打开 OmniBoard](https://omniboard.tv/) · 网页端 AI 漫剧无限画布，与字字动画数据互通
+- 在「软件设置 → 基础设置 → 界面语言」切换内置语言，点击 **＋** 导入自定义语言包。
 - [下载自定义语言包 / Language packs](./locales/) · Français · Deutsch · Bahasa Indonesia · Русский
 
 ## 🌟 主要功能

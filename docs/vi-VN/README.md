@@ -11,7 +11,7 @@ Chia tiểu thuyết hoặc kịch bản thành các cảnh quay, tạo ảnh v�
 
 ## ⚡ [Nền tảng Credits TypeTale](https://zizidonghua.com/)
 
-Chọn các mô hình ngôn ngữ, hình ảnh và video giá thấp trên cùng một nền tảng. Bạn có thể chuyển một chương truyện thành kịch bản phân cảnh, tạo hình nhân vật rồi làm chuyển động cảnh mở đầu.
+Chọn các mô hình ngôn ngữ, hình ảnh và video giá thấp trên cùng một nền tảng.
 
 | Nhóm | Ví dụ về mô hình | Ứng dụng |
 | --- | --- | --- |

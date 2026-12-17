@@ -11,7 +11,7 @@ Zerlege einen Roman oder ein Drehbuch in Einstellungen, erstelle Bilder und Clip
 
 ## ⚡ [TypeTale Credits-Plattform](https://zizidonghua.com/)
 
-Wähle günstige Sprach-, Bild- und Videomodelle auf einer Plattform. Erstelle etwa aus einem Romankapitel ein Storyboard, entwirf Figuren und animiere die erste Einstellung.
+Wähle günstige Sprach-, Bild- und Videomodelle auf einer Plattform.
 
 | Bereich | Modellbeispiele | Anwendung |
 | --- | --- | --- |

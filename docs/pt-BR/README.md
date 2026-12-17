@@ -11,7 +11,7 @@ Divida uma história ou um roteiro em planos, gere imagens e vídeos em lote e d
 
 ## ⚡ [Plataforma de Créditos TypeTale](https://zizidonghua.com/)
 
-Escolha modelos de linguagem, imagem e vídeo de baixo custo em um só lugar. Transforme um capítulo em storyboard, crie o visual dos personagens e dê movimento ao primeiro plano.
+Escolha modelos de linguagem, imagem e vídeo de baixo custo em um só lugar.
 
 | Categoria | Exemplos de modelos | O que você pode fazer |
 | --- | --- | --- |

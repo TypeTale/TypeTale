@@ -11,7 +11,7 @@ Urai novel atau naskah menjadi rangkaian pengambilan gambar, buat gambar dan vid
 
 ## ⚡ [Platform Kredit TypeTale](https://zizidonghua.com/)
 
-Pilih model bahasa, gambar, dan video berbiaya rendah di satu platform. Ubah satu bab novel menjadi papan cerita, rancang tokoh, lalu hidupkan gambar pembuka.
+Pilih model bahasa, gambar, dan video berbiaya rendah di satu platform.
 
 | Kategori | Contoh model | Kegunaan |
 | --- | --- | --- |

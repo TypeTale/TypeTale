@@ -11,7 +11,7 @@ Découpez un récit ou un scénario en plans, générez les images et les vidéo
 
 ## ⚡ [Plateforme de crédits TypeTale](https://zizidonghua.com/)
 
-Accédez à des modèles de langage, d’image et de vidéo à petit prix. À partir d’un chapitre de roman, préparez un storyboard, dessinez vos personnages et animez le premier plan.
+Accédez à des modèles de langage, d’image et de vidéo à petit prix.
 
 | Catégorie | Exemples de modèles | Usages |
 | --- | --- | --- |

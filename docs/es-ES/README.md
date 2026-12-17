@@ -11,7 +11,7 @@ Divide una novela o un guion en planos, genera imágenes y vídeos por lotes y d
 
 ## ⚡ [Plataforma de créditos TypeTale](https://zizidonghua.com/)
 
-Elige entre modelos económicos de lenguaje, imagen y vídeo en un solo lugar. Puedes convertir un capítulo en un guion gráfico, diseñar a los protagonistas y animar el primer plano.
+Elige entre modelos económicos de lenguaje, imagen y vídeo en un solo lugar.
 
 | Categoría | Ejemplos de modelos | Para qué sirven |
 | --- | --- | --- |

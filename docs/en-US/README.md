@@ -11,7 +11,7 @@ Start with a novel or script, break it into shots, generate images and clips in 
 
 ## ⚡ [TypeTale Credits Platform](https://zizidonghua.com/)
 
-Choose low-cost models for language, image and video tasks on one platform. For example, turn a chapter into a shot list, design a character, then animate the opening shot.
+Choose low-cost models for language, image and video tasks on one platform.
 
 | Task | Example models | What you can do |
 | --- | --- | --- |

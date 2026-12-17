@@ -11,7 +11,7 @@
 ## 🚀 快速上手
 
 - [下载字字动画客户端](https://typetale.top/) · Windows 版和 Mac 版（Mac 仅支持 Apple M 系列芯片）
-- [打开 OmniBoard](https://omniboard.tv/) · 独立的 AI 漫剧无限画布，可在浏览器中使用
+- [打开 OmniBoard](https://omniboard.tv/) · 网页端 AI 漫剧无限画布，与字字动画数据互通
 
 ## 🌟 主要功能
 
@@ -101,7 +101,7 @@
 
 ## 👋 关于我们
 
-字字动画（TypeTale）和 OmniBoard 是两款独立的 AI 创作工具，均由杭州字字动画科技有限公司开发。
+字字动画（TypeTale）和 OmniBoard 均由杭州字字动画科技有限公司开发。两端数据互通，使用同一账号登录后，你可以在字字动画客户端和 OmniBoard 网页端编辑同一个画布项目。
 
 - **[字字动画](https://typetale.top/)** 是免费的桌面端 AI 视频创作软件，适合批量制作小说推文、AI 漫剧和 AI 短剧。字字动画还提供漫剧版权申请与发行服务。
 - **[OmniBoard](https://omniboard.tv/)** 是网页端 AI 漫剧无限画布，适合逐个镜头调整画面，也支持多人在同一张画布上协作。

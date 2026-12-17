@@ -12,6 +12,7 @@
 
 - [下载字字动画客户端](https://typetale.top/) · Windows 版和 Mac 版（Mac 仅支持 Apple M 系列芯片）
 - [打开 OmniBoard](https://omniboard.tv/) · 网页端 AI 漫剧无限画布，与字字动画数据互通
+- [下载自定义语言包 / Language packs](./locales/) · Français · Deutsch · Bahasa Indonesia · Русский
 
 ## 🌟 主要功能
 

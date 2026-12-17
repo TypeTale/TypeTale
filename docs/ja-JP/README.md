@@ -17,9 +17,9 @@
 
 | 種類 | モデルの例 | 用途 |
 | --- | --- | --- |
-| 言語 | DeepSeek V4 Flash · Qwen3.8 Omni Flash | 脚本のリライト、カット割り、プロンプト作成 |
-| 画像 | Qwen Image 2.0 Pro · MiniMax H3 | キャラクターや背景のデザイン、絵コンテの作画 |
-| 動画 | Seedance 2.5 · HappyWan · Wan 2.7 | テキストや画像から動画を生成、開始・終了フレームの指定 |
+| 言語 | Qwen4-Max · DeepSeek V4.1 Flash | 脚本のリライト、カット割り、プロンプト作成 |
+| 画像 | Omni-Image 2.5 · Omni-Nano 3 | キャラクターや背景のデザイン、絵コンテの作画 |
+| 動画 | Seedance 2.5 · HappyWan · Wan3.0 | テキストや画像から動画を生成、開始・終了フレームの指定 |
 
 [モデルと最新料金を見る](https://zizidonghua.com/pricing) · クラウドモデルの利用は任意です。選んだモデルと設定に応じて従量制で課金されます。
 

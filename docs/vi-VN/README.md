@@ -17,9 +17,9 @@ Chọn các mô hình ngôn ngữ, hình ảnh và video giá thấp trên cùng
 
 | Nhóm | Ví dụ về mô hình | Ứng dụng |
 | --- | --- | --- |
-| Ngôn ngữ | DeepSeek V4 Flash · Qwen3.8 Omni Flash | Viết lại kịch bản, phân cảnh và soạn câu lệnh. |
-| Hình ảnh | Qwen Image 2.0 Pro · MiniMax H3 | Thiết kế nhân vật, bối cảnh và vẽ phân cảnh. |
-| Video | Seedance 2.5 · HappyWan · Wan 2.7 | Tạo video từ văn bản hoặc ảnh, chỉ định khung hình đầu và cuối. |
+| Ngôn ngữ | Qwen4-Max · DeepSeek V4.1 Flash | Viết lại kịch bản, phân cảnh và soạn câu lệnh. |
+| Hình ảnh | Omni-Image 2.5 · Omni-Nano 3 | Thiết kế nhân vật, bối cảnh và vẽ phân cảnh. |
+| Video | Seedance 2.5 · HappyWan · Wan3.0 | Tạo video từ văn bản hoặc ảnh, chỉ định khung hình đầu và cuối. |
 
 [Xem mô hình và giá hiện tại](https://zizidonghua.com/pricing) · Bạn có thể tùy chọn dùng mô hình đám mây. Chi phí được tính theo mức sử dụng, mô hình và thông số đã chọn.
 

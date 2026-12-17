@@ -17,9 +17,9 @@ Choose low-cost models for language, image and video tasks on one platform.
 
 | Task | Example models | What you can do |
 | --- | --- | --- |
-| Language | DeepSeek V4 Flash · Qwen3.8 Omni Flash | Adapt a script, break down scenes and write prompts. |
-| Images | Qwen Image 2.0 Pro · MiniMax H3 | Design characters, build sets and generate storyboard frames. |
-| Video | Seedance 2.5 · HappyWan · Wan 2.7 | Turn text or images into clips and animate between two keyframes. |
+| Language | Qwen4-Max · DeepSeek V4.1 Flash | Adapt a script, break down scenes and write prompts. |
+| Images | Omni-Image 2.5 · Omni-Nano 3 | Design characters, build sets and generate storyboard frames. |
+| Video | Seedance 2.5 · HappyWan · Wan3.0 | Turn text or images into clips and animate between two keyframes. |
 
 [View models and current prices](https://zizidonghua.com/pricing) · Cloud models are optional and billed by usage. Rates depend on the model and settings.
 

@@ -17,9 +17,9 @@ Wähle günstige Sprach-, Bild- und Videomodelle auf einer Plattform.
 
 | Bereich | Modellbeispiele | Anwendung |
 | --- | --- | --- |
-| Sprache | DeepSeek V4 Flash · Qwen3.8 Omni Flash | Drehbücher überarbeiten, Einstellungen planen und Prompts schreiben. |
-| Bild | Qwen Image 2.0 Pro · MiniMax H3 | Figuren, Schauplätze und Storyboardbilder gestalten. |
-| Video | Seedance 2.5 · HappyWan · Wan 2.7 | Texte oder Bilder in Clips verwandeln und das erste und letzte Bild vorgeben. |
+| Sprache | Qwen4-Max · DeepSeek V4.1 Flash | Drehbücher überarbeiten, Einstellungen planen und Prompts schreiben. |
+| Bild | Omni-Image 2.5 · Omni-Nano 3 | Figuren, Schauplätze und Storyboardbilder gestalten. |
+| Video | Seedance 2.5 · HappyWan · Wan3.0 | Texte oder Bilder in Clips verwandeln und das erste und letzte Bild vorgeben. |
 
 [Modelle und aktuelle Preise ansehen](https://zizidonghua.com/pricing) · Cloudmodelle sind optional. Die Kosten richten sich nach Nutzung, Modell und gewählten Einstellungen.
 

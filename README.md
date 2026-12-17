@@ -17,9 +17,9 @@
 
 | 类别 | 模型示例 | 适合做什么 |
 | --- | --- | --- |
-| 语言模型 | DeepSeek V4 Flash · Qwen3.8 Omni Flash | 改写剧本、拆分分镜、编写提示词 |
-| 图片模型 | Qwen Image 2.0 Pro · MiniMax H3 | 设计角色、搭建场景、绘制分镜 |
-| 视频模型 | Seedance 2.5 · HappyWan · Wan 2.7 | 文生视频、图生视频、指定首尾帧生成视频 |
+| 语言模型 | Qwen4-Max · DeepSeek V4.1 Flash | 改写剧本、拆分分镜、编写提示词 |
+| 图片模型 | Omni-Image 2.5 · Omni-Nano 3 | 设计角色、搭建场景、绘制分镜 |
+| 视频模型 | Seedance 2.5 · HappyWan · Wan3.0 | 文生视频、图生视频、指定首尾帧生成视频 |
 
 [查看模型与实时价格](https://zizidonghua.com/pricing) · 云端模型可按需选用，按用量计费，具体费用取决于模型和生成参数。
 

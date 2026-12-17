@@ -17,9 +17,9 @@
 
 | 類別 | 模型範例 | 適用情境 |
 | --- | --- | --- |
-| 語言模型 | DeepSeek V4 Flash · Qwen3.8 Omni Flash | 改寫劇本、拆分分鏡、撰寫提示詞。 |
-| 圖片模型 | Qwen Image 2.0 Pro · MiniMax H3 | 設計角色、場景和分鏡畫面。 |
-| 影片模型 | Seedance 2.5 · HappyWan · Wan 2.7 | 文字生成影片、圖片生成影片、指定首尾影格。 |
+| 語言模型 | Qwen4-Max · DeepSeek V4.1 Flash | 改寫劇本、拆分分鏡、撰寫提示詞。 |
+| 圖片模型 | Omni-Image 2.5 · Omni-Nano 3 | 設計角色、場景和分鏡畫面。 |
+| 影片模型 | Seedance 2.5 · HappyWan · Wan3.0 | 文字生成影片、圖片生成影片、指定首尾影格。 |
 
 [查看模型與即時價格](https://zizidonghua.com/pricing) · 雲端模型可自由選用，依用量計費，實際費用依模型與參數而定。
 

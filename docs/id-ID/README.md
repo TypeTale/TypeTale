@@ -17,9 +17,9 @@ Pilih model bahasa, gambar, dan video berbiaya rendah di satu platform.
 
 | Kategori | Contoh model | Kegunaan |
 | --- | --- | --- |
-| Bahasa | DeepSeek V4 Flash · Qwen3.8 Omni Flash | Mengadaptasi naskah, menyusun adegan, dan menulis prompt. |
-| Gambar | Qwen Image 2.0 Pro · MiniMax H3 | Merancang tokoh, latar, dan gambar papan cerita. |
-| Video | Seedance 2.5 · HappyWan · Wan 2.7 | Membuat video dari teks atau gambar serta menentukan bingkai awal dan akhir. |
+| Bahasa | Qwen4-Max · DeepSeek V4.1 Flash | Mengadaptasi naskah, menyusun adegan, dan menulis prompt. |
+| Gambar | Omni-Image 2.5 · Omni-Nano 3 | Merancang tokoh, latar, dan gambar papan cerita. |
+| Video | Seedance 2.5 · HappyWan · Wan3.0 | Membuat video dari teks atau gambar serta menentukan bingkai awal dan akhir. |
 
 [Lihat model dan harga terbaru](https://zizidonghua.com/pricing) · Penggunaan model cloud bersifat opsional. Biaya dihitung sesuai pemakaian, model, dan pengaturan.
 

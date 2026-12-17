@@ -17,9 +17,9 @@ Elige entre modelos económicos de lenguaje, imagen y vídeo en un solo lugar.
 
 | Categoría | Ejemplos de modelos | Para qué sirven |
 | --- | --- | --- |
-| Lenguaje | DeepSeek V4 Flash · Qwen3.8 Omni Flash | Adaptar guiones, planificar planos y redactar instrucciones. |
-| Imagen | Qwen Image 2.0 Pro · MiniMax H3 | Diseñar personajes y escenarios e ilustrar el guion gráfico. |
-| Vídeo | Seedance 2.5 · HappyWan · Wan 2.7 | Crear vídeos a partir de texto o imágenes y definir los fotogramas inicial y final. |
+| Lenguaje | Qwen4-Max · DeepSeek V4.1 Flash | Adaptar guiones, planificar planos y redactar instrucciones. |
+| Imagen | Omni-Image 2.5 · Omni-Nano 3 | Diseñar personajes y escenarios e ilustrar el guion gráfico. |
+| Vídeo | Seedance 2.5 · HappyWan · Wan3.0 | Crear vídeos a partir de texto o imágenes y definir los fotogramas inicial y final. |
 
 [Consultar modelos y precios actuales](https://zizidonghua.com/pricing) · El uso de modelos en la nube es opcional. Se factura por consumo según el modelo y los ajustes elegidos.
 

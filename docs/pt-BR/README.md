@@ -17,9 +17,9 @@ Escolha modelos de linguagem, imagem e vídeo de baixo custo em um só lugar.
 
 | Categoria | Exemplos de modelos | O que você pode fazer |
 | --- | --- | --- |
-| Linguagem | DeepSeek V4 Flash · Qwen3.8 Omni Flash | Adaptar roteiros, planejar os planos e escrever prompts. |
-| Imagem | Qwen Image 2.0 Pro · MiniMax H3 | Desenhar personagens, cenários e quadros do storyboard. |
-| Vídeo | Seedance 2.5 · HappyWan · Wan 2.7 | Gerar vídeos com texto ou imagens e definir os quadros inicial e final. |
+| Linguagem | Qwen4-Max · DeepSeek V4.1 Flash | Adaptar roteiros, planejar os planos e escrever prompts. |
+| Imagem | Omni-Image 2.5 · Omni-Nano 3 | Desenhar personagens, cenários e quadros do storyboard. |
+| Vídeo | Seedance 2.5 · HappyWan · Wan3.0 | Gerar vídeos com texto ou imagens e definir os quadros inicial e final. |
 
 [Ver modelos e preços atuais](https://zizidonghua.com/pricing) · O uso dos modelos na nuvem é opcional. A cobrança é por consumo e varia de acordo com o modelo e as configurações.
 

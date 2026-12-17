@@ -17,9 +17,9 @@
 
 | 종류 | 모델 예시 | 활용 예시 |
 | --- | --- | --- |
-| 언어 | DeepSeek V4 Flash · Qwen3.8 Omni Flash | 대본 각색, 컷 구성, 프롬프트 작성 |
-| 이미지 | Qwen Image 2.0 Pro · MiniMax H3 | 인물과 배경 디자인, 콘티 이미지 생성 |
-| 영상 | Seedance 2.5 · HappyWan · Wan 2.7 | 텍스트나 이미지로 영상 생성, 첫 프레임과 마지막 프레임 지정 |
+| 언어 | Qwen4-Max · DeepSeek V4.1 Flash | 대본 각색, 컷 구성, 프롬프트 작성 |
+| 이미지 | Omni-Image 2.5 · Omni-Nano 3 | 인물과 배경 디자인, 콘티 이미지 생성 |
+| 영상 | Seedance 2.5 · HappyWan · Wan3.0 | 텍스트나 이미지로 영상 생성, 첫 프레임과 마지막 프레임 지정 |
 
 [모델 및 현재 요금 보기](https://zizidonghua.com/pricing) · 클라우드 모델은 선택 사항이며 모델과 설정에 따라 사용량만큼 요금이 부과됩니다.
 

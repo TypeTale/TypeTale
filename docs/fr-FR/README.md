@@ -17,9 +17,9 @@ Accédez à des modèles de langage, d’image et de vidéo à petit prix.
 
 | Catégorie | Exemples de modèles | Usages |
 | --- | --- | --- |
-| Langage | DeepSeek V4 Flash · Qwen3.8 Omni Flash | Adapter un scénario, le découper en plans et rédiger des consignes. |
-| Image | Qwen Image 2.0 Pro · MiniMax H3 | Créer les personnages, les décors et les vignettes du storyboard. |
-| Vidéo | Seedance 2.5 · HappyWan · Wan 2.7 | Générer une séquence à partir d’un texte ou d’une image et définir la première et la dernière image. |
+| Langage | Qwen4-Max · DeepSeek V4.1 Flash | Adapter un scénario, le découper en plans et rédiger des consignes. |
+| Image | Omni-Image 2.5 · Omni-Nano 3 | Créer les personnages, les décors et les vignettes du storyboard. |
+| Vidéo | Seedance 2.5 · HappyWan · Wan3.0 | Générer une séquence à partir d’un texte ou d’une image et définir la première et la dernière image. |
 
 [Voir les modèles et les tarifs actuels](https://zizidonghua.com/pricing) · Les modèles en ligne sont facultatifs. Leur utilisation est facturée selon la consommation, le modèle et les réglages.
 

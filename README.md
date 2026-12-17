@@ -9,6 +9,8 @@
 
 🎉 字字动画目前**完全免费**，并承诺现有功能与以后的基础功能**永久免费**。
 
+💡 有功能建议或遇到问题，欢迎[提交 Issue](https://github.com/TypeTale/TypeTale/issues) 或到 [QQ 频道](https://pd.qq.com/g/pd97018963) 交流。我们会认真阅读大家的反馈，优先处理受欢迎的建议。🙂
+
 ## ⚡ [字字动画算力平台](https://zizidonghua.com/)
 
 字字动画算力平台提供**语言、图片、视频**三大类低价模型。
@@ -20,8 +22,6 @@
 | 视频模型 | Seedance 2.5 · HappyWan · Wan 2.7 | 文生视频、图生视频、指定首尾帧生成视频 |
 
 [查看模型与实时价格](https://zizidonghua.com/pricing) · 云端模型可按需选用，按用量计费，具体费用取决于模型和生成参数。
-
-💡 有功能建议或遇到问题，欢迎[提交 Issue](https://github.com/TypeTale/TypeTale/issues) 或到 [QQ 频道](https://pd.qq.com/g/pd97018963) 交流。我们会认真阅读大家的反馈，优先处理受欢迎的建议。🙂
 
 ## 🚀 快速上手
 

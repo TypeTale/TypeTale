@@ -9,6 +9,8 @@
 
 🎉 TypeTale은 현재 **완전 무료**입니다. 기존 기능과 앞으로 추가될 기본 기능은 **영구 무료**로 제공합니다.
 
+💡 [문제 또는 제안 등록](https://github.com/TypeTale/TypeTale/issues) · [QQ 채널 참여](https://pd.qq.com/g/pd97018963)
+
 ## ⚡ [TypeTale 크레딧 플랫폼](https://zizidonghua.com/)
 
 언어, 이미지, 영상 분야의 저렴한 모델을 한곳에서 선택할 수 있습니다.
@@ -27,8 +29,6 @@
 - [OmniBoard 열기](https://omniboard.tv/) · 브라우저에서 같은 캔버스를 이어서 편집할 수 있습니다.
 - **설정 → 일반 → 언어**에서 **한국어**를 선택하세요. [언어 팩 다운로드](../../locales/README.md)<br>
   `软件设置 → 基础设置 → 界面语言 → 한국어`
-
-💡 [문제 또는 제안 등록](https://github.com/TypeTale/TypeTale/issues) · [QQ 채널 참여](https://pd.qq.com/g/pd97018963)
 
 ## 🌟 주요 기능
 

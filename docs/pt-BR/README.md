@@ -9,6 +9,8 @@ Divida uma história ou um roteiro em planos, gere imagens e vídeos em lote e d
 
 🎉 O TypeTale é **totalmente gratuito**. Os recursos atuais e os recursos básicos que lançarmos no futuro serão **gratuitos para sempre**.
 
+💡 [Informar um problema ou dar uma sugestão](https://github.com/TypeTale/TypeTale/issues) · [Entrar no canal do QQ](https://pd.qq.com/g/pd97018963)
+
 ## ⚡ [Plataforma de Créditos TypeTale](https://zizidonghua.com/)
 
 Escolha modelos de linguagem, imagem e vídeo de baixo custo em um só lugar.
@@ -27,8 +29,6 @@ Escolha modelos de linguagem, imagem e vídeo de baixo custo em um só lugar.
 - [Abrir o OmniBoard](https://omniboard.tv/) · Continue a edição da mesma tela de criação pelo navegador.
 - Em **Configurações → Geral → Idioma**, escolha **Português**. [Baixar pacotes de idiomas](../../locales/README.md)<br>
   `软件设置 → 基础设置 → 界面语言 → Português`
-
-💡 [Informar um problema ou dar uma sugestão](https://github.com/TypeTale/TypeTale/issues) · [Entrar no canal do QQ](https://pd.qq.com/g/pd97018963)
 
 ## 🌟 Principais recursos
 

@@ -9,6 +9,8 @@ Divide una novela o un guion en planos, genera imágenes y vídeos por lotes y d
 
 🎉 TypeTale es **totalmente gratuito**. Todas las funciones actuales y las funciones básicas que incorporemos seguirán siendo **gratuitas para siempre**.
 
+💡 [Comunicar un problema o sugerir una mejora](https://github.com/TypeTale/TypeTale/issues) · [Unirse al canal de QQ](https://pd.qq.com/g/pd97018963)
+
 ## ⚡ [Plataforma de créditos TypeTale](https://zizidonghua.com/)
 
 Elige entre modelos económicos de lenguaje, imagen y vídeo en un solo lugar.
@@ -27,8 +29,6 @@ Elige entre modelos económicos de lenguaje, imagen y vídeo en un solo lugar.
 - [Abrir OmniBoard](https://omniboard.tv/) · Sigue editando el mismo lienzo en el navegador.
 - Elige **Español** en **Ajustes → General → Idioma**. [Descargar paquetes de idiomas](../../locales/README.md)<br>
   `软件设置 → 基础设置 → 界面语言 → Español`
-
-💡 [Comunicar un problema o sugerir una mejora](https://github.com/TypeTale/TypeTale/issues) · [Unirse al canal de QQ](https://pd.qq.com/g/pd97018963)
 
 ## 🌟 Funciones principales
 

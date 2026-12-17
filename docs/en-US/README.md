@@ -9,6 +9,8 @@ Start with a novel or script, break it into shots, generate images and clips in 
 
 🎉 TypeTale is **completely free**. All existing features and future core features will **stay free forever**.
 
+💡 [Open an issue](https://github.com/TypeTale/TypeTale/issues) · [Join our QQ channel](https://pd.qq.com/g/pd97018963)
+
 ## ⚡ [TypeTale Credits Platform](https://zizidonghua.com/)
 
 Choose low-cost models for language, image and video tasks on one platform.
@@ -27,8 +29,6 @@ Choose low-cost models for language, image and video tasks on one platform.
 - [Open OmniBoard](https://omniboard.tv/) · Continue working on the same canvas in your browser.
 - Choose **English** under **Settings → General → Language**. [Download a language pack](../../locales/README.md)<br>
   `软件设置 → 基础设置 → 界面语言 → English`
-
-💡 [Open an issue](https://github.com/TypeTale/TypeTale/issues) · [Join our QQ channel](https://pd.qq.com/g/pd97018963)
 
 ## 🌟 Features
 

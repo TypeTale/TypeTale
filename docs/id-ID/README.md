@@ -9,6 +9,8 @@ Urai novel atau naskah menjadi rangkaian pengambilan gambar, buat gambar dan vid
 
 🎉 TypeTale **sepenuhnya gratis**. Semua fitur yang tersedia saat ini dan fitur dasar yang akan ditambahkan **tetap gratis selamanya**.
 
+💡 [Laporkan masalah atau berikan saran](https://github.com/TypeTale/TypeTale/issues) · [Gabung ke kanal QQ](https://pd.qq.com/g/pd97018963)
+
 ## ⚡ [Platform Kredit TypeTale](https://zizidonghua.com/)
 
 Pilih model bahasa, gambar, dan video berbiaya rendah di satu platform.
@@ -27,8 +29,6 @@ Pilih model bahasa, gambar, dan video berbiaya rendah di satu platform.
 - [Buka OmniBoard](https://omniboard.tv/) · Lanjutkan menyunting kanvas yang sama di peramban.
 - **[Unduh paket bahasa Indonesia](https://raw.githubusercontent.com/TypeTale/TypeTale/main/locales/id-ID.json)** Buka **Settings → General → Language**, klik **＋**, lalu **Import Pack (.json)** dan pilih berkas yang diunduh. Antarmuka akan beralih ke bahasa Indonesia. Sejumlah fitur baru masih menggunakan bahasa Inggris.<br>
   `软件设置 → 基础设置 → 界面语言 → ＋ → 导入语言包 (.json)`
-
-💡 [Laporkan masalah atau berikan saran](https://github.com/TypeTale/TypeTale/issues) · [Gabung ke kanal QQ](https://pd.qq.com/g/pd97018963)
 
 ## 🌟 Fitur utama
 

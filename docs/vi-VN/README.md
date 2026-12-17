@@ -9,6 +9,8 @@ Chia tiểu thuyết hoặc kịch bản thành các cảnh quay, tạo ảnh v�
 
 🎉 TypeTale hiện **hoàn toàn miễn phí**. Các tính năng hiện có và các tính năng cơ bản bổ sung sau này sẽ **miễn phí vĩnh viễn**.
 
+💡 [Báo lỗi hoặc góp ý](https://github.com/TypeTale/TypeTale/issues) · [Tham gia kênh QQ](https://pd.qq.com/g/pd97018963)
+
 ## ⚡ [Nền tảng Credits TypeTale](https://zizidonghua.com/)
 
 Chọn các mô hình ngôn ngữ, hình ảnh và video giá thấp trên cùng một nền tảng.
@@ -27,8 +29,6 @@ Chọn các mô hình ngôn ngữ, hình ảnh và video giá thấp trên cùng
 - [Mở OmniBoard](https://omniboard.tv/) · Tiếp tục chỉnh sửa cùng một bảng vẽ trên trình duyệt.
 - Chọn **Tiếng Việt** trong **Cài đặt → Chung → Ngôn ngữ**. [Tải gói ngôn ngữ](../../locales/README.md)<br>
   `软件设置 → 基础设置 → 界面语言 → Tiếng Việt`
-
-💡 [Báo lỗi hoặc góp ý](https://github.com/TypeTale/TypeTale/issues) · [Tham gia kênh QQ](https://pd.qq.com/g/pd97018963)
 
 ## 🌟 Tính năng chính
 

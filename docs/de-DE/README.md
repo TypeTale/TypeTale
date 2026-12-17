@@ -9,6 +9,8 @@ Zerlege einen Roman oder ein Drehbuch in Einstellungen, erstelle Bilder und Clip
 
 🎉 TypeTale ist **vollständig kostenlos**. Alle bestehenden Funktionen und künftigen Grundfunktionen **bleiben dauerhaft kostenlos**.
 
+💡 [Problem melden oder Idee vorschlagen](https://github.com/TypeTale/TypeTale/issues) · [Zum QQ-Kanal](https://pd.qq.com/g/pd97018963)
+
 ## ⚡ [TypeTale Credits-Plattform](https://zizidonghua.com/)
 
 Wähle günstige Sprach-, Bild- und Videomodelle auf einer Plattform.
@@ -27,8 +29,6 @@ Wähle günstige Sprach-, Bild- und Videomodelle auf einer Plattform.
 - [OmniBoard öffnen](https://omniboard.tv/) · Bearbeite dieselbe Arbeitsfläche im Browser weiter.
 - **[Deutsches Sprachpaket herunterladen](https://raw.githubusercontent.com/TypeTale/TypeTale/main/locales/de-DE.json)** Öffne **Settings → General → Language**, klicke auf **＋** und dann auf **Import Pack (.json)**. Wähle die Datei aus. Die Oberfläche wechselt zu Deutsch. Einige neuere Funktionen erscheinen noch auf Englisch.<br>
   `软件设置 → 基础设置 → 界面语言 → ＋ → 导入语言包 (.json)`
-
-💡 [Problem melden oder Idee vorschlagen](https://github.com/TypeTale/TypeTale/issues) · [Zum QQ-Kanal](https://pd.qq.com/g/pd97018963)
 
 ## 🌟 Funktionen
 

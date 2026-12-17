@@ -9,6 +9,8 @@
 
 🎉 字字動畫目前**完全免費**，並承諾現有功能與未來的基礎功能**永久免費**。
 
+💡 [提交問題或建議](https://github.com/TypeTale/TypeTale/issues) · [加入 QQ 頻道](https://pd.qq.com/g/pd97018963)
+
 ## ⚡ [字字動畫算力平台](https://zizidonghua.com/)
 
 平台提供語言、圖片和影片三大類低價模型。
@@ -27,8 +29,6 @@
 - [開啟 OmniBoard](https://omniboard.tv/) · 網頁版無限畫布與字字動畫資料互通。
 - 在**軟體設定 → 基礎設定 → 介面語言**選擇「繁體中文」。 [下載自訂語言包](../../locales/README.md)<br>
   `软件设置 → 基础设置 → 界面语言 → 繁體中文`
-
-💡 [提交問題或建議](https://github.com/TypeTale/TypeTale/issues) · [加入 QQ 頻道](https://pd.qq.com/g/pd97018963)
 
 ## 🌟 主要功能
 

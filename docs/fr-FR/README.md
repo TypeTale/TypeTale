@@ -9,6 +9,8 @@ Découpez un récit ou un scénario en plans, générez les images et les vidéo
 
 🎉 TypeTale est **entièrement gratuit**. Toutes les fonctions actuelles et les futures fonctions de base **resteront gratuites à vie**.
 
+💡 [Signaler un problème ou proposer une idée](https://github.com/TypeTale/TypeTale/issues) · [Rejoindre le canal QQ](https://pd.qq.com/g/pd97018963)
+
 ## ⚡ [Plateforme de crédits TypeTale](https://zizidonghua.com/)
 
 Accédez à des modèles de langage, d’image et de vidéo à petit prix.
@@ -27,8 +29,6 @@ Accédez à des modèles de langage, d’image et de vidéo à petit prix.
 - [Ouvrir OmniBoard](https://omniboard.tv/) · Poursuivez le travail sur le même canevas dans votre navigateur.
 - **[Télécharger le pack français](https://raw.githubusercontent.com/TypeTale/TypeTale/main/locales/fr-FR.json)** Ouvrez **Settings → General → Language**, cliquez sur **＋**, puis sur **Import Pack (.json)** et sélectionnez le fichier. L’interface passe en français. Certaines fonctions récentes restent en anglais.<br>
   `软件设置 → 基础设置 → 界面语言 → ＋ → 导入语言包 (.json)`
-
-💡 [Signaler un problème ou proposer une idée](https://github.com/TypeTale/TypeTale/issues) · [Rejoindre le canal QQ](https://pd.qq.com/g/pd97018963)
 
 ## 🌟 Fonctionnalités
 
